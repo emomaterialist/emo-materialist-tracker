@@ -3154,3 +3154,12 @@ body[data-theme="sage-lilac"] .xp-tile-num.xp-level { color: #6E9160; /* Level n
 .today-nav-sel option { color: #1A1028; /* option text in the open list */ background: #FFFFFF; /* option background in the open list */ }
 /* Looking at another day: a dashed outline on the bar so it's clear this isn't today */
 .today-past .today-bar { outline: 1.5px dashed var(--c-pink); /* "not today" outline */ outline-offset: 2px; }
+
+/* ===== Demo mode banner (only shows on the /demo page) ===== */
+#demo-banner { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 99999; display: flex; align-items: center; gap: 10px; flex-wrap: nowrap; white-space: nowrap; justify-content: center;
+  max-width: calc(100% - 24px); padding: 10px 14px 10px 18px; border-radius: 999px; font: 600 13px/1.3 system-ui, sans-serif;
+  color: #FFFFFF; /* banner text */ background: rgba(20, 14, 32, 0.92); /* banner background */ box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35); }
+#demo-banner a { color: #FFD84D; /* "Get your own tracker" link */ font-weight: 800; text-decoration: none; white-space: nowrap; }
+#demo-banner button { height: auto; min-height: 0; padding: 2px 8px; border: 0; border-radius: 999px; cursor: pointer; font-size: 12px;
+  color: #FFFFFF; /* ✕ */ background: rgba(255, 255, 255, 0.15); /* ✕ button */ }
+@media (max-width: 900px) { #demo-banner { flex-wrap: wrap; white-space: normal; border-radius: 16px; bottom: 8px; font-size: 12px; } }
