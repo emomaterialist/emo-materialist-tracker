@@ -21,7 +21,7 @@
   };
   try { Object.defineProperty(window, 'localStorage', { value: fakeStorage, configurable: true }); } catch (e) {}
 
-  var ETSY_URL = 'https://www.etsy.com/shop/EmoMaterialist';   // ← put your listing link here
+    var ETSY_URL = 'https://www.etsy.com/listing/4556310218/emo-materialist-habit-tracker-web-app';   // ← your listing link
 
   // ---------- helpers ----------
   function iso(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
